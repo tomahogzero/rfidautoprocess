@@ -1,0 +1,430 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="14.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{45D80104-BD0E-42BF-B921-3DBE6008F0E8}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Sub Main</StartupObject>
+    <RootNamespace>TimeAttendance</RootNamespace>
+    <AssemblyName>AutoProcessRFID</AssemblyName>
+    <MyType>Console</MyType>
+    <ApplicationIcon>TimeICon.ico</ApplicationIcon>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <OldToolsVersion>3.5</OldToolsVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <PublishUrl>D:\SourceCode\CKC\Update\publish_timeat\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>3</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <PublishWizardCompleted>true</PublishWizardCompleted>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>AutoProcessRFID.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>AutoProcessRFID.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022,42353,42354,42355</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestCertificateThumbprint>836A7AB21229A288999112E9C3CF9A1551B93374</ManifestCertificateThumbprint>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ManifestKeyFile>TimeAttendance_TemporaryKey.pfx</ManifestKeyFile>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GenerateManifests>false</GenerateManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <SignManifests>false</SignManifests>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup>
+    <TargetZone>LocalIntranet</TargetZone>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Accessibility" />
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="DevComponents.DotNetBar2, Version=9.0.0.0, Culture=neutral, PublicKeyToken=e116d99a00eca71b, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\DotNetBar\Bin\DevComponents.DotNetBar2.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevComponents.TreeGX, Version=10.0.0.3, Culture=neutral, PublicKeyToken=cfcbd7476b2389d1" />
+    <Reference Include="DevExpress.BonusSkins.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Charts.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.CodeParser.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Data.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.DataAccess.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Office.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Pdf.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.PivotGrid.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.RichEdit.v20.1.Export, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Printing.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.RichEdit.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Sparkline.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.Data.Desktop.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Utils.v20.1.UI, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.Xpo.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraBars.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraCharts.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraEditors.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraGauges.v20.1.Core, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraGrid.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraLayout.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraNavBar.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraPrinting.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="DevExpress.XtraReports.v20.1, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL" />
+    <Reference Include="DevExpress.XtraReports.v20.1.Extensions, Version=20.1.3.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" />
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=11.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ReportViewer.Common, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.ReportViewer.WinForms, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="Microsoft.VisualBasic.Compatibility" />
+    <Reference Include="office, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\office.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="SecDecLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\SecDecLib.dll</HintPath>
+    </Reference>
+    <Reference Include="SecEncLib, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\SecEncLib.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Drawing.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Class\cDateTime.vb" />
+    <Compile Include="Class\cEnum.vb" />
+    <Compile Include="Class\CExcel.vb" />
+    <Compile Include="Class\cExport.vb" />
+    <Compile Include="Class\cImage.vb" />
+    <Compile Include="Class\cImport_CheckField.vb" />
+    <Compile Include="Class\cLang_Message.vb" />
+    <Compile Include="Class\cProcessTime.vb" />
+    <Compile Include="Class\cResult.vb" />
+    <Compile Include="Class\cValGolbal.vb" />
+    <Compile Include="Class\db.vb" />
+    <Compile Include="Class\GetData.vb" />
+    <Compile Include="Class\modStartup.vb" />
+    <Compile Include="Class\SearchData.vb" />
+    <Compile Include="Data\cLocationDevices.vb" />
+    <Compile Include="Data\cLocation.vb" />
+    <Compile Include="Data\cTickets.vb" />
+    <Compile Include="frmGenProcessAndQueue.Designer.vb">
+      <DependentUpon>frmGenProcessAndQueue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="frmGenProcessAndQueue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Language_resource\res_month.Designer.vb" />
+    <Compile Include="Language_resource\res_month.en-US.Designer.vb" />
+    <Compile Include="Language_resource\res_warning_message.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>res_warning_message.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Language_resource\res_warning_message_spacial.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>res_warning_message_spacial.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Login\frmLoginDatabase.Designer.vb">
+      <DependentUpon>frmLoginDatabase.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\frmLoginDatabase.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Login\frmLoginPage.Designer.vb">
+      <DependentUpon>frmLoginPage.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Login\frmLoginPage.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmBasicPage2.Designer.vb">
+      <DependentUpon>frmBasicPage2.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmBasicPage2.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmBasicPage3.designer.vb">
+      <DependentUpon>frmBasicPage3.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmBasicPage3.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmUserLogIn.Designer.vb">
+      <DependentUpon>frmUserLogIn.vb</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu_LogIn\frmUserLogIn.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Models\RFIDModel.vb" />
+    <Compile Include="Module\GenCode.vb" />
+    <Compile Include="Module\ModSystem.vb" />
+    <Compile Include="Module\ThaiBaht.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="src\AppConstants.vb" />
+    <Compile Include="src\AppVar.vb" />
+    <Compile Include="src\models\User.vb" />
+    <Compile Include="src\utils\DBManager.vb" />
+    <Compile Include="src\utils\MsgManager.vb" />
+    <Compile Include="src\utils\UICulture.vb" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="frmGenProcessAndQueue.resx">
+      <DependentUpon>frmGenProcessAndQueue.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language_resource\res_month.en-US.resx" />
+    <EmbeddedResource Include="Language_resource\res_month.resx" />
+    <EmbeddedResource Include="Language_resource\res_warning_message.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>res_warning_message.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Language_resource\res_warning_message_spacial.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>res_warning_message_spacial.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\frmLoginDatabase.resx">
+      <DependentUpon>frmLoginDatabase.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\frmLoginPage.en-US.resx">
+      <DependentUpon>frmLoginPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Login\frmLoginPage.resx">
+      <DependentUpon>frmLoginPage.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmBasicPage2.en-US.resx">
+      <DependentUpon>frmBasicPage2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmBasicPage2.resx">
+      <DependentUpon>frmBasicPage2.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmBasicPage3.en-US.resx">
+      <DependentUpon>frmBasicPage3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmBasicPage3.resx">
+      <DependentUpon>frmBasicPage3.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmUserLogIn.en-US.resx">
+      <DependentUpon>frmUserLogIn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu_LogIn\frmUserLogIn.resx">
+      <DependentUpon>frmUserLogIn.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\licenses.licx" />
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\app.manifest" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="TimeAttendance_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Actions-stock-save-as%281%29.ico" />
+    <None Include="Resources\Delete%282%29.ico" />
+    <None Include="Resources\Log-Out.ico" />
+    <None Include="Resources\Actions-edit-clear-locationbar-rtl.ico" />
+    <None Include="Resources\Fixicon-Slate-Works.ico" />
+    <None Include="Resources\Fixicon-Slate-Works1.ico" />
+    <None Include="Resources\Dapino-Summer-Holiday-Sun.ico" />
+    <None Include="Resources\Oxygen-Icons.org-Oxygen-Categories-applications-office.ico" />
+    <None Include="Resources\Mazenl77-I-Like-Buttons-Aqua-Next.ico" />
+    <None Include="Resources\Mazenl77-I-Like-Buttons-Aqua-Previous.ico" />
+    <None Include="Resources\Oxygen-Icons.org-Oxygen-Actions-media-seek-forward.ico" />
+    <None Include="Resources\Oxygen-Icons.org-Oxygen-Actions-media-seek-backward.ico" />
+    <None Include="Resources\login.png" />
+    <None Include="Resources\System-Key.ico" />
+    <None Include="Resources\logout.ico" />
+    <None Include="Resources\Actions-stock-save-as%281%291.ico" />
+    <None Include="Resources\Pencil.ico" />
+    <None Include="Resources\Actions-button-cancel.ico" />
+    <None Include="Resources\Actions-edit-clear-locationbar-rtl1.ico" />
+    <None Include="Resources\Logout%281%29.ico" />
+    <None Include="Resources\3d-Database-Table.ico" />
+    <None Include="Resources\Icojam-Blue-Bits-User-settings.ico" />
+    <None Include="Resources\Printed-Matter-Books-icon.png" />
+    <None Include="Resources\Tatice-Operating-Systems-Windows%281%29.ico" />
+    <None Include="Resources\Apps-kmymoney-icon64.png" />
+    <None Include="Resources\Design-Database-development.ico" />
+    <None Include="Resources\Rafiqul-Hassan-Blogger-Key.ico" />
+    <None Include="Resources\Matter-Books.ico" />
+    <None Include="Resources\Alarm-Plus%281%29.ico" />
+    <None Include="Resources\Alarm-Minus.ico" />
+    <None Include="Resources\-Checked-user.ico" />
+    <None Include="Resources\Actions-button-cancel1.ico" />
+    <None Include="Resources\TextBox.jpg" />
+    <None Include="Resources\TextBox.png" />
+    <None Include="Resources\Finger-hand-key-password-press-push-512.png" />
+    <None Include="Resources\Finger-hand-key-password-press-push-512-2.png" />
+    <None Include="Resources\Finger-hand-key-password-press-push-512-3.png" />
+    <None Include="Resources\Finger-hand-key-password-press-push-32x32.png" />
+    <None Include="Resources\button-yellow.png" />
+    <None Include="Resources\button-yellow1.png" />
+    <None Include="Resources\boader-write.png" />
+    <None Include="Resources\cicle-white.png" />
+    <None Include="Resources\boader-write2.png" />
+    <None Include="Resources\boader200x200.png" />
+    <None Include="Resources\1.png" />
+    <None Include="Resources\2.png" />
+    <None Include="Resources\3.png" />
+    <None Include="Resources\SILO TRUCK trailer new.png" />
+    <None Include="Resources\SILO TRUCK 7 bulk new.png" />
+    <None Include="Resources\SILO TRUCK 4 bulk new.png" />
+    <None Include="Resources\SILO TRUCK 3 bulk new.png" />
+    <None Include="Resources\button-white.png" />
+    <None Include="Resources\button-blue.png" />
+    <None Include="Resources\button-sky.png" />
+    <None Include="Resources\button100x50-yellow.png" />
+    <None Include="Resources\small-button-blue.png" />
+    <None Include="Resources\Button-red.png" />
+    <None Include="Resources\button-red2.png" />
+    <None Include="Resources\button_gay.png" />
+    <Content Include="TimeICon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0 %28x86%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.0 %28x86%29</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="src\controller\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AppService\AppService.csproj">
+      <Project>{e9dfd4c7-6421-4174-9462-d585628fe3c2}</Project>
+      <Name>AppService</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\lib\constdefault.vbproj">
+      <Project>{f75889cc-74ee-4d11-94be-e7b12e714d5a}</Project>
+      <Name>constdefault</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
